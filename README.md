@@ -174,3 +174,9 @@ The framework integrates the following methods and tools:
 - NSGA-II for multi-objective optimization.
 - pymoo for evolutionary optimization.
 
+## Scientific Reference
+
+This project is inspired by the methodology developed and applied in the following research, which investigated ANN-assisted multi-objective optimization of a hybrid battery thermal management system. The original research implementation was developed in MATLAB, while this repository provides a configurable Python implementation of the underlying methodology.
+
+• Haj Ebrahim Hosseini, A.; Houshfar, E. “Surrogate-assisted multi-objective optimization of hybrid thermoelectric–liquid battery thermal management systems.” Energy Conversion and Management, 371 (2027). DOI: 10.1016/j.enconman.2026.122238
+
