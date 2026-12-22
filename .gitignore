@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets
+*.csv
+*.xlsx
+
+# Trained models
+*.keras
+*.h5
+*.pkl
+*.joblib
+
+# KerasTuner outputs
+ann_tuning/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
